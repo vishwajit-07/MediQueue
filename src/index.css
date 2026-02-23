@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1e3a8a;
+  --color-secondary: #14b8a6;
+  --color-dark: #1f2937;
+  --color-light: #f9fafb;
+  --color-graytext: #6b7280;
+}
+
+.react-calendar__tile--active {
+  background: transparent !important;
+  color: inherit !important;
+}
+
+.react-calendar__tile:enabled:hover {
+  background-color: #e5e7eb !important;
+}
+
+.holiday-tile {
+  background-color: #dc2626 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+.selected-tile {
+  background-color: #1e3a8a !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: url("./assets/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  overflow-y: auto;
+  scrollbar-width: none; 
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; 
+}

@@ -1,0 +1,675 @@
+{
+  "users": [
+    {
+      "id": "1010",
+      "name": "admin admin admin",
+      "email": "admin123@gmail.com",
+      "contact": "7766449955",
+      "role": "admin",
+      "address": "78 Nehru Nagar, Pune",
+      "password": "Admin@123",
+      "cpassword": "Admin@123"
+    },
+    {
+      "id": "dd29",
+      "name": "patient patient patient",
+      "email": "patient123@gmail.com",
+      "contact": "7755664488",
+      "role": "patient",
+      "address": "12 MG Road, Mumbai",
+      "password": "Patient@123",
+      "cpassword": "Patient@123"
+    },
+    {
+      "id": "71d4",
+      "name": "Doctor Doctor Doctor",
+      "email": "doc123@gmail.com",
+      "contact": "8854623153",
+      "role": "doctor",
+      "address": "101,Bangalore",
+      "password": "Doctor@123",
+      "cpassword": "Doctor@123",
+      "specialization": "MBBS",
+      "clinic": "Jupiter hospital",
+      "certificate": "/certificates/Screenshot from 2026-02-10 16-53-13.png",
+      "isVerified": true
+    },
+    {
+      "id": "33f1",
+      "name": "Doctor second",
+      "email": "doc213@gmail.com",
+      "contact": "7733449966",
+      "role": "doctor",
+      "address": "45 Park Street, Gujrat",
+      "password": "Doctor2@123",
+      "cpassword": "Doctor2@123",
+      "specialization": "Homiopathy",
+      "clinic": "Swastik clinic",
+      "certificate": "/public/certificates/avatar.jpeg",
+      "isVerified": false
+    },
+    {
+      "id": "7c63",
+      "name": "Vishwajit Mavalankar",
+      "email": "vishwajitmavalankar54339@gmail.com",
+      "contact": "7744112255",
+      "role": "patient",
+      "address": "201,Amrut shrusti appartment",
+      "password": "Vishwajit@2001",
+      "cpassword": "Vishwajit@2001",
+      "specialization": "",
+      "clinic": "",
+      "certificate": "",
+      "isVerified": false
+    }
+  ],
+  "holidays": [],
+  "slots": [
+    {
+      "id": "a02c",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "10:15",
+      "isBooked": true
+    },
+    {
+      "id": "dabc",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "10:30",
+      "isBooked": false
+    },
+    {
+      "id": "287f",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "10:45",
+      "isBooked": false
+    },
+    {
+      "id": "844f",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:00",
+      "isBooked": false
+    },
+    {
+      "id": "9a29",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:15",
+      "isBooked": false
+    },
+    {
+      "id": "6ac9",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:30",
+      "isBooked": false
+    },
+    {
+      "id": "28e1",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:45",
+      "isBooked": false
+    },
+    {
+      "id": "2644",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:00",
+      "isBooked": false
+    },
+    {
+      "id": "9317",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:15",
+      "isBooked": false
+    },
+    {
+      "id": "fe30",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:30",
+      "isBooked": false
+    },
+    {
+      "id": "dda0",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:45",
+      "isBooked": false
+    },
+    {
+      "id": "558f",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:00",
+      "isBooked": false
+    },
+    {
+      "id": "b481",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:15",
+      "isBooked": false
+    },
+    {
+      "id": "a7d7",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:30",
+      "isBooked": false
+    },
+    {
+      "id": "1eaa",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:45",
+      "isBooked": false
+    },
+    {
+      "id": "eaf5",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:00",
+      "isBooked": false
+    },
+    {
+      "id": "815e",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:15",
+      "isBooked": false
+    },
+    {
+      "id": "8b65",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:30",
+      "isBooked": false
+    },
+    {
+      "id": "e19f",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:45",
+      "isBooked": false
+    },
+    {
+      "id": "9f83",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:00",
+      "isBooked": false
+    },
+    {
+      "id": "cf09",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:15",
+      "isBooked": false
+    },
+    {
+      "id": "5b88",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:30",
+      "isBooked": false
+    },
+    {
+      "id": "82e2",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:45",
+      "isBooked": false
+    },
+    {
+      "id": "a20f",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:00",
+      "isBooked": false
+    },
+    {
+      "id": "f5e8",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:15",
+      "isBooked": false
+    },
+    {
+      "id": "0a69",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:30",
+      "isBooked": false
+    },
+    {
+      "id": "df46",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:45",
+      "isBooked": false
+    },
+    {
+      "id": "6eef",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:00",
+      "isBooked": false
+    },
+    {
+      "id": "b2fc",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:15",
+      "isBooked": false
+    },
+    {
+      "id": "6f03",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:30",
+      "isBooked": false
+    },
+    {
+      "id": "6cfb",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:45",
+      "isBooked": false
+    },
+    {
+      "id": "5954",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:00",
+      "isBooked": false
+    },
+    {
+      "id": "9013",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:15",
+      "isBooked": false
+    },
+    {
+      "id": "dca9",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "10:00",
+      "isBooked": false
+    },
+    {
+      "id": "83b4",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:30",
+      "isBooked": false
+    },
+    {
+      "id": "7200",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "10:15",
+      "isBooked": false
+    },
+    {
+      "id": "6f8f",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:45",
+      "isBooked": false
+    },
+    {
+      "id": "4775",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "10:30",
+      "isBooked": false
+    },
+    {
+      "id": "9770",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "10:45",
+      "isBooked": false
+    },
+    {
+      "id": "1f13",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:00",
+      "isBooked": false
+    },
+    {
+      "id": "69aa",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:00",
+      "isBooked": false
+    },
+    {
+      "id": "502c",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:15",
+      "isBooked": false
+    },
+    {
+      "id": "8469",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:15",
+      "isBooked": false
+    },
+    {
+      "id": "e075",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:30",
+      "isBooked": false
+    },
+    {
+      "id": "50f1",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:30",
+      "isBooked": false
+    },
+    {
+      "id": "17a6",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:45",
+      "isBooked": false
+    },
+    {
+      "id": "ca3b",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "11:45",
+      "isBooked": false
+    },
+    {
+      "id": "d4db",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:00",
+      "isBooked": false
+    },
+    {
+      "id": "39a5",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:15",
+      "isBooked": false
+    },
+    {
+      "id": "ae95",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:30",
+      "isBooked": false
+    },
+    {
+      "id": "1ac9",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "12:45",
+      "isBooked": false
+    },
+    {
+      "id": "7f37",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:00",
+      "isBooked": false
+    },
+    {
+      "id": "dc3e",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:15",
+      "isBooked": false
+    },
+    {
+      "id": "1cdc",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:30",
+      "isBooked": false
+    },
+    {
+      "id": "c441",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "13:45",
+      "isBooked": false
+    },
+    {
+      "id": "2d9d",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:00",
+      "isBooked": false
+    },
+    {
+      "id": "4d04",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:15",
+      "isBooked": false
+    },
+    {
+      "id": "8a60",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:30",
+      "isBooked": false
+    },
+    {
+      "id": "2540",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "14:45",
+      "isBooked": false
+    },
+    {
+      "id": "c38d",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:00",
+      "isBooked": false
+    },
+    {
+      "id": "0f1a",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:15",
+      "isBooked": false
+    },
+    {
+      "id": "f36e",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:30",
+      "isBooked": false
+    },
+    {
+      "id": "0604",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "15:45",
+      "isBooked": false
+    },
+    {
+      "id": "bd60",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:00",
+      "isBooked": false
+    },
+    {
+      "id": "a2c7",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:15",
+      "isBooked": false
+    },
+    {
+      "id": "34b4",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:30",
+      "isBooked": false
+    },
+    {
+      "id": "a832",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "16:45",
+      "isBooked": false
+    },
+    {
+      "id": "edd4",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:00",
+      "isBooked": false
+    },
+    {
+      "id": "fbdf",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:15",
+      "isBooked": false
+    },
+    {
+      "id": "6440",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:30",
+      "isBooked": false
+    },
+    {
+      "id": "8077",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "17:45",
+      "isBooked": false
+    },
+    {
+      "id": "33b2",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:00",
+      "isBooked": false
+    },
+    {
+      "id": "b17a",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:15",
+      "isBooked": false
+    },
+    {
+      "id": "98e2",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:30",
+      "isBooked": false
+    },
+    {
+      "id": "296e",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "18:45",
+      "isBooked": false
+    },
+    {
+      "id": "03c1",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:00",
+      "isBooked": false
+    },
+    {
+      "id": "4d99",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:15",
+      "isBooked": false
+    },
+    {
+      "id": "b9ac",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:30",
+      "isBooked": false
+    },
+    {
+      "id": "eb72",
+      "doctorId": "71d4",
+      "date": "2026-02-24",
+      "time": "19:45",
+      "isBooked": false
+    }
+  ],
+  "appointments": [
+    {
+      "id": "3065",
+      "doctorId": "71d4",
+      "sloteId": "a02c",
+      "date": "2026-02-23",
+      "time": "10:15",
+      "status": "completed",
+      "patientId": "7c63"
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": "c309",
+      "doctorId": "71d4",
+      "patientId": "dd29",
+      "appointmentId": null,
+      "diagnosis": "nsbdfd",
+      "medicines": "bddosf",
+      "notes": "dbfisfos",
+      "createdAt": "2026-02-12T17:07:24.389Z"
+    },
+    {
+      "id": "f215",
+      "doctorId": "71d4",
+      "patientId": "dd29",
+      "appointmentId": null,
+      "diagnosis": "afbdjas ",
+      "medicines": "bsdfhsfd",
+      "notes": "bskjdfbsdhfphpas",
+      "createdAt": "2026-02-12T17:14:43.951Z"
+    },
+    {
+      "id": "1e40",
+      "doctorId": "71d4",
+      "patientId": "dd29",
+      "appointmentId": null,
+      "diagnosis": "jsdohas",
+      "medicines": "sjdaohs",
+      "notes": "sbdaosd",
+      "createdAt": "2026-02-13T09:09:08.976Z"
+    },
+    {
+      "id": "0b18",
+      "doctorId": "71d4",
+      "patientId": "7c63",
+      "appointmentId": "3065",
+      "diagnosis": "Fever",
+      "medicines": "hal  hlhslkla  hhsldkla",
+      "notes": "ajkhda hjhsdjd aso",
+      "createdAt": "2026-02-23T05:05:57.543Z"
+    }
+  ]
+}
